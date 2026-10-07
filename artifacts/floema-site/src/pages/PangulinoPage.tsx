@@ -537,6 +537,8 @@ function NergySection() {
     { name: "Filtros de Ar", desc: "Garantem ar limpo para uma combustão eficiente, protegendo os componentes internos contra poeiras e partículas abrasivas.", detalhe: "Combustão • Poeiras • Protecção" },
     { name: "Filtros de Combustível", desc: "Removem partículas e água antes que atinjam bombas e injetores, assegurando maior eficiência, menor consumo e proteção do sistema de injeção.", detalhe: "Água • Injecção • Eficiência" },
     { name: "Filtros Hidráulicos", desc: "Contribuem para a limpeza dos circuitos hidráulicos, protegendo bombas, válvulas e cilindros, reduzindo paragens e aumentando a produtividade.", detalhe: "Bombas • Válvulas • Cilindros" },
+    { name: "Filtros de Ar Condicionado", desc: "Ajudam a reter poeiras e impurezas no sistema de climatização, contribuindo para um ambiente mais limpo e confortável no interior da viatura.", detalhe: "Climatização • Ar limpo • Conforto" },
+    { name: "Separadores de Água", desc: "Separam a água do combustível antes que esta alcance a bomba e os injetores, ajudando a proteger o sistema de alimentação e o desempenho do motor.", detalhe: "Combustível • Proteção • Desempenho" },
   ];
 
   const BRAKE_PRODUCTS = [
@@ -567,6 +569,16 @@ function NergySection() {
     <svg key="d" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
       <path d="M12 3 4 6v5c0 5.25 3.4 8.45 8 10 4.6-1.55 8-4.75 8-10V6l-8-3Z"/>
       <path d="m9 12 2 2 4-4"/>
+    </svg>,
+    <svg key="e" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 3v3M12 18v3M4.2 7.5l2.6 1.5M17.2 15l2.6 1.5M4.2 16.5 6.8 15M17.2 9l2.6-1.5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M2 12h2M20 12h2"/>
+    </svg>,
+    <svg key="f" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 3s-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11Z"/>
+      <path d="M5 20h14"/>
+      <path d="M8.5 15.5c.5 1 1.5 1.5 2.5 1.5"/>
     </svg>,
   ];
 
@@ -614,18 +626,31 @@ function NergySection() {
             NERGYTECH
           </span>
           <h2 style={{ fontSize: "clamp(1.8rem,1rem+3vw,3.5rem)", fontWeight: 600, color: "#111111", letterSpacing: "-0.03em", lineHeight: 1.08, margin: "0 0 28px" }}>
-            Engenharia de filtragem.<br />Máximo desempenho.
+            Soluções para cada sistema
           </h2>
           <p style={{ fontSize: "clamp(0.88rem,0.78rem+0.38vw,1rem)", color: "rgba(0,0,0,0.62)", lineHeight: 1.78, margin: "0 0 18px" }}>
-            Protegemos motores, sistemas hidráulicos e equipamentos industriais com soluções de filtragem desenvolvidas para ambientes exigentes. Cada filtro é concebido para proporcionar máxima eficiência, elevada durabilidade e desempenho consistente, reduzindo custos de manutenção e aumentando a disponibilidade operacional.
+            A Nergytech apresenta uma gama de produtos para a manutenção de viaturas e equipamentos, com soluções para diferentes sistemas e aplicações:
           </p>
-          <p style={{ fontSize: "clamp(0.88rem,0.78rem+0.38vw,1rem)", color: "rgba(0,0,0,0.62)", lineHeight: 1.78, margin: "0 0 32px" }}>
-            Somos especializados em soluções de filtragem para os setores automotivo, agrícola, industrial, construção, mineração e geração de energia. A nossa missão é proteger os equipamentos que movimentam negócios, garantindo fiabilidade e produtividade em cada aplicação.
+          <div style={{ display: "flex", flexDirection: "column", gap: "12px", marginBottom: "22px" }}>
+            <p style={{ fontSize: "clamp(0.84rem,0.76rem+0.3vw,0.96rem)", color: "rgba(0,0,0,0.62)", lineHeight: 1.7, margin: 0 }}>
+              <strong style={{ color: "#111111" }}>Filtros</strong> — filtros de óleo, ar, combustível, ar condicionado, hidráulicos e separadores de água, destinados à proteção de motores, sistemas hidráulicos e outros componentes.
+            </p>
+            <p style={{ fontSize: "clamp(0.84rem,0.76rem+0.3vw,0.96rem)", color: "rgba(0,0,0,0.62)", lineHeight: 1.7, margin: 0 }}>
+              <strong style={{ color: "#111111" }}>Componentes de travagem</strong> — pastilhas, calços, discos, tambores e outros acessórios para a manutenção do sistema de travagem.
+            </p>
+            <p style={{ fontSize: "clamp(0.84rem,0.76rem+0.3vw,0.96rem)", color: "rgba(0,0,0,0.62)", lineHeight: 1.7, margin: 0 }}>
+              <strong style={{ color: "#111111" }}>Escovas limpa-para-brisas</strong> — soluções para diferentes modelos de viaturas, que ajudam a manter a visibilidade em condições de chuva e poeira.
+            </p>
+            <p style={{ fontSize: "clamp(0.84rem,0.76rem+0.3vw,0.96rem)", color: "rgba(0,0,0,0.62)", lineHeight: 1.7, margin: 0 }}>
+              <strong style={{ color: "#111111" }}>Acessórios automóveis</strong> — uma vasta gama de artigos para manutenção, substituição e conservação de viaturas.
+            </p>
+          </div>
+          <p style={{ fontSize: "clamp(0.84rem,0.76rem+0.3vw,0.96rem)", color: "rgba(0,0,0,0.62)", lineHeight: 1.7, margin: "0 0 18px" }}>
+            Com aplicações nos setores automóvel, agrícola, industrial, da construção e da mineração, a Nergytech oferece opções para as necessidades de cada operação.
           </p>
-          <span style={{ display: "inline-flex", alignItems: "center", gap: "8px", fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.06em", color: NAVY }}>
-            <span style={{ width: "28px", height: "2px", background: NAVY, display: "inline-block" }} />
-            Proteção para equipamentos que não podem parar
-          </span>
+          <p style={{ fontSize: "clamp(0.84rem,0.76rem+0.3vw,0.96rem)", color: NAVY, lineHeight: 1.6, fontWeight: 600, margin: 0 }}>
+            Uma gama completa para acompanhar cada desafio.
+          </p>
         </motion.div>
 
         <motion.div
@@ -640,7 +665,7 @@ function NergySection() {
       <div style={{ background: NAVY, display: "grid", gridTemplateColumns: isMobile ? "1fr" : "repeat(3,1fr)" }}>
         {[
           { value: "7",    label: isMobile ? "Setores" : "Setores de aplicação" },
-          { value: "4",    label: isMobile ? "Soluções" : "Tipos de filtros" },
+          { value: "6",    label: isMobile ? "Soluções" : "Tipos de filtros" },
           { value: "100%", label: isMobile ? "Foco" : "Foco no desempenho" },
         ].map((s, i) => (
           <motion.div key={i} variants={FADE_UP} initial="hidden" whileInView="visible" viewport={{ once: false, amount: 0.3 }} custom={i * 0.1}
