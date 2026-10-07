@@ -6,10 +6,6 @@ import { NavLogo }       from "../components/layout/NavLogo";
 import heroImg           from "@assets/pangulino-hero-optimized.jpg";
 import wheelbarrowImg    from "@assets/ChatGPT_Image_6_de_jun._de_2026,_01_23_38_1780705424458.png";
 import nergyImg1         from "@assets/ChatGPT_Image_26_de_mai._de_2026,_14_26_17_2_1780147809888.png";
-import nergyImg2         from "@assets/ChatGPT_Image_26_de_mai._de_2026,_14_26_17_3_1780147827214.png";
-import nergyImg3         from "@assets/IMG_20250903_113401_1780387574299.jpg";
-import nergyImg4         from "@assets/IMG_20250903_111532_1780387597136.jpg";
-import nergyImg5         from "@assets/1000015282_1780387656692.jpg";
 import ag55WorkshopImg   from "@assets/ChatGPT_Image_28_de_set._de_2026,_21_55_44_1790636440030.png";
 import ag55Img2          from "@assets/20250903_124326_1780417637563.jpg";
 import { LazyImage }     from "../components/ui/lazy-image";
@@ -677,16 +673,6 @@ function NergySection() {
           >
             <div style={{ fontSize: isMobile ? "clamp(1.8rem,6vw,2.6rem)" : "clamp(2.2rem,1rem+4vw,4.5rem)", fontWeight: 700, color: "#ffffff", letterSpacing: "-0.04em", lineHeight: 1, margin: isMobile ? "0" : "0 0 8px", flexShrink: 0 }}>{s.value}</div>
             <div style={{ fontSize: "clamp(0.68rem,0.58rem+0.38vw,0.82rem)", fontWeight: 500, color: "rgba(255,255,255,0.55)", letterSpacing: "0.08em", textTransform: "uppercase", textAlign: isMobile ? "left" : "center" }}>{s.label}</div>
-          </motion.div>
-        ))}
-      </div>
-
-      {/* Gallery strip */}
-      <div style={{ background: "#0a0a0a", display: "grid", gridTemplateColumns: isMobile ? "repeat(2,1fr)" : "repeat(4,1fr)", gap: "2px" }}>
-        {[nergyImg2, nergyImg3, nergyImg4, nergyImg5].map((src, i) => (
-          <motion.div key={i} variants={FADE_UP} initial="hidden" whileInView="visible" viewport={{ once: false, amount: 0.1 }} custom={i * 0.08}
-            style={{ aspectRatio: "3/4", overflow: "hidden", position: "relative" }}>
-            <img src={src} alt={`Nergytech ${i + 1}`} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
           </motion.div>
         ))}
       </div>
