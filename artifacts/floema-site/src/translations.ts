@@ -146,20 +146,12 @@ export const translations = {
       lerMais: "Ler mais",
       items: [
         {
-          titulo: "Gasosa Auto Agro expande presença no Huambo",
-          resumo: "A nova instalação no Huambo reforça a capacidade de resposta da empresa às províncias do planalto central, com mais de 3 000 m² dedicados a armazém e oficina.",
+          titulo: "Abertura da loja em Luanda",
+          resumo: "Em janeiro de 2026, a Gasosa Auto Agro inaugurou a sua loja em Luanda, ampliando a sua presença e aproximando os seus produtos e serviços dos clientes da capital.",
         },
         {
-          titulo: "Parceria exclusiva Nergytech reforçada para 2025",
-          resumo: "A Gasosa Auto Agro renova e amplia o acordo de representação exclusiva com a Nergytech em Angola, trazendo novas referências de baterias e acessórios ao mercado.",
-        },
-        {
-          titulo: "Pangulino lança linha de ferramentas para o campo angolano",
-          resumo: "A marca própria da Gasosa Auto Agro apresenta uma nova gama de ferramentas agrícolas desenvolvida especificamente para as condições do solo angolano.",
-        },
-        {
-          titulo: "Gasosa presente na Feira Internacional de Luanda 2025",
-          resumo: "Com um stand de mais de 200 m², a Gasosa Auto Agro marcou presença na FILDA 2025, apresentando ao público as suas marcas representadas e produtos Pangulino.",
+          titulo: "Novas instalações no Lubango em fase final de construção",
+          resumo: "As obras das novas instalações da Gasosa Auto Agro no Lubango estão quase concluídas. Este investimento permitirá ampliar a capacidade operacional e oferecer melhores condições de atendimento aos nossos clientes.",
         },
       ],
       pageLabel: "Notícias",
@@ -423,20 +415,12 @@ export const translations = {
       lerMais: "Read more",
       items: [
         {
-          titulo: "Gasosa Auto Agro expands presence in Huambo",
-          resumo: "The new facility in Huambo strengthens the company's ability to serve the central plateau provinces, with over 3,000 m² dedicated to warehousing and workshop operations.",
+          titulo: "Opening of the Luanda store",
+          resumo: "In January 2026, Gasosa Auto Agro opened its store in Luanda, expanding its presence and bringing its products and services closer to customers in the capital.",
         },
         {
-          titulo: "Exclusive Nergytech partnership strengthened for 2025",
-          resumo: "Gasosa Auto Agro renews and expands its exclusive representation agreement with Nergytech in Angola, bringing new battery and accessories references to the market.",
-        },
-        {
-          titulo: "Pangulino launches tool range for Angolan farmers",
-          resumo: "Gasosa Auto Agro's own brand presents a new range of agricultural tools developed specifically for Angolan soil conditions.",
-        },
-        {
-          titulo: "Gasosa at Luanda International Fair 2025",
-          resumo: "With a stand of over 200 m², Gasosa Auto Agro featured at FILDA 2025, showcasing its represented brands and Pangulino products to the public.",
+          titulo: "New Lubango facilities nearing completion",
+          resumo: "Construction of Gasosa Auto Agro's new facilities in Lubango is almost complete. This investment will expand operational capacity and provide better service conditions for our customers.",
         },
       ],
       pageLabel: "News",
@@ -700,20 +684,12 @@ export const translations = {
       lerMais: "Leer más",
       items: [
         {
-          titulo: "Gasosa Auto Agro amplía su presencia en Huambo",
-          resumo: "Las nuevas instalaciones en Huambo refuerzan la capacidad de respuesta de la empresa en las provincias del altiplano central, con más de 3 000 m² dedicados a almacén y taller.",
+          titulo: "Apertura de la tienda en Luanda",
+          resumo: "En enero de 2026, Gasosa Auto Agro inauguró su tienda en Luanda, ampliando su presencia y acercando sus productos y servicios a los clientes de la capital.",
         },
         {
-          titulo: "Alianza exclusiva con Nergytech reforzada para 2025",
-          resumo: "Gasosa Auto Agro renueva y amplía su acuerdo de representación exclusiva con Nergytech en Angola, incorporando nuevas referencias de baterías y accesorios al mercado.",
-        },
-        {
-          titulo: "Pangulino lanza gama de herramientas para el campo angoleño",
-          resumo: "La marca propia de Gasosa Auto Agro presenta una nueva gama de herramientas agrícolas desarrollada específicamente para las condiciones del suelo angoleño.",
-        },
-        {
-          titulo: "Gasosa presente en la Feria Internacional de Luanda 2025",
-          resumo: "Con un stand de más de 200 m², Gasosa Auto Agro participó en la FILDA 2025, presentando al público sus marcas representadas y los productos Pangulino.",
+          titulo: "Nuevas instalaciones en Lubango en fase final de construcción",
+          resumo: "Las obras de las nuevas instalaciones de Gasosa Auto Agro en Lubango están casi terminadas. Esta inversión permitirá ampliar la capacidad operativa y ofrecer mejores condiciones de atención a nuestros clientes.",
         },
       ],
       pageLabel: "Noticias",
