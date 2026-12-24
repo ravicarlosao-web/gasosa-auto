@@ -1,7 +1,7 @@
 {
-  "buildCommand": "pnpm --filter @workspace/floema-site run build",
+  "buildCommand": "npm run build --workspace=@workspace/floema-site",
   "outputDirectory": "artifacts/floema-site/dist/public",
-  "installCommand": "pnpm install --frozen-lockfile",
+  "installCommand": "npm install --legacy-peer-deps",
   "framework": null,
   "env": {
     "BASE_PATH": "/"
