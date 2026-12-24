@@ -18,6 +18,7 @@ import { ParceirosSection } from "../components/sections/ParceirosSection";
 import { UltimasNoticiasSection } from "../components/sections/UltimasNoticiasSection";
 import { useLang } from "../i18n";
 import { useSEO, FAQ_SCHEMA } from "../lib/use-seo";
+import { setPendingAnchor } from "../lib/scroll-anchor";
 
 const FAQ_ITEMS = [
   { q: "O que é a Pangulino?", a: "A Pangulino é uma marca angolana de ferramentas agrícolas criada em 2019 pela Gasosa Auto Agro. Oferece enxadas, pás, ancas, carrinhos de mão e outros equipamentos para o campo, reconhecida pela durabilidade e qualidade no mercado angolano." },
@@ -326,7 +327,13 @@ export function HomePage() {
               >
                 {t.hero.cardText1}<br />{t.hero.cardText2}
               </p>
-              <div className="absolute bottom-3 left-3 flex items-center whitespace-nowrap">
+              <Link
+                href="/contactos"
+                onClick={() => setPendingAnchor("formulario")}
+                aria-label={t.hero.contactBtn}
+                className="absolute bottom-3 left-3 flex items-center whitespace-nowrap cursor-pointer transition-transform duration-200 hover:scale-105 active:scale-95"
+                style={{ textDecoration: "none" }}
+              >
                 <div
                   className="flex items-center justify-center rounded-full flex-shrink-0"
                   style={{
@@ -357,7 +364,7 @@ export function HomePage() {
                     {t.hero.contactBtn}
                   </span>
                 </div>
-              </div>
+              </Link>
             </motion.div>
           </div>
         </main>

@@ -325,10 +325,12 @@ export function ContactosPage() {
 
       {/* ── Contact form ── */}
       <section
+        id="formulario"
         style={{
           background: "#111111",
           paddingTop: "clamp(56px, 9vw, 120px)",
           paddingBottom: "clamp(56px, 9vw, 120px)",
+          scrollMarginTop: "84px",
         }}
       >
         <div
