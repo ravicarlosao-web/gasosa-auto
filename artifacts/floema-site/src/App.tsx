@@ -10,7 +10,8 @@ import { NoticiasPage } from "./pages/NoticiasPage";
 import { ContactosPage } from "./pages/ContactosPage";
 import { PangulinoPage } from "./pages/PangulinoPage";
 import { PrivacidadePage } from "./pages/PrivacidadePage";
-import { SHOW_BRANDS_PAGE } from "./lib/features";
+import { SnowEffect } from "./components/layout/SnowEffect";
+import { SHOW_BRANDS_PAGE, SHOW_CHRISTMAS_SNOW } from "./lib/features";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -43,6 +44,7 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <LangProvider>
+          {SHOW_CHRISTMAS_SNOW && <SnowEffect />}
           <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
             <Router />
           </WouterRouter>

@@ -4,6 +4,12 @@
  */
 export const SHOW_BRANDS_PAGE = false;
 
+/**
+ * Toggle the subtle holiday snowfall effect starting below the header.
+ * Set to `false` to disable the seasonal effect cleanly.
+ */
+export const SHOW_CHRISTMAS_SNOW = true;
+
 const HIDDEN_BRANDS_NAV_ITEMS = new Set([
   "MARCAS QUE REPRESENTAMOS",
   "BRANDS WE REPRESENT",
