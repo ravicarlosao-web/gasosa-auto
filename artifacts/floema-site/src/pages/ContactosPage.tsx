@@ -12,6 +12,8 @@ import { AngolaMap } from "../components/AngolaMap";
 import { useLang } from "../i18n";
 import { useSEO, LOCAL_BUSINESS_LUANDA, LOCAL_BUSINESS_LUBANGO, LOCAL_BUSINESS_HUAMBO } from "../lib/use-seo";
 
+const WHATSAPP_NUMBER = "244931242408"; // +244 931 242 408
+
 export function ContactosPage() {
   const { t } = useLang();
 
@@ -28,8 +30,7 @@ export function ContactosPage() {
   const [winW, setWinW] = useState(() => (typeof window !== "undefined" ? window.innerWidth : 1280));
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
   const [sent, setSent] = useState(false);
-  const [sending, setSending] = useState(false);
-  const [formError, setFormError] = useState(false);
+  const [whatsappUrl, setWhatsappUrl] = useState("");
 
   useEffect(() => {
     const onResize = () => setWinW(window.innerWidth);
@@ -46,30 +47,29 @@ export function ContactosPage() {
   const PAD  = { paddingLeft: "clamp(20px, 5vw, 80px)", paddingRight: "clamp(20px, 5vw, 80px)" };
   const WRAP = { maxWidth: "1400px", margin: "0 auto", ...PAD };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setSending(true);
-    setFormError(false);
-    try {
-      const res = await fetch(
-        `https://formspree.io/f/${import.meta.env.VITE_FORMSPREE_ID}`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(form),
-        }
-      );
-      if (res.ok) {
-        setSent(true);
-        setForm({ name: "", email: "", subject: "", message: "" });
-      } else {
-        setFormError(true);
-      }
-    } catch {
-      setFormError(true);
-    } finally {
-      setSending(false);
-    }
+    const lines = [
+      "Olá! Vim através do site da Gasosa Auto Agro.",
+      "",
+      `Nome: ${form.name.trim()}`,
+      `Email: ${form.email.trim()}`,
+      `Assunto: ${form.subject.trim()}`,
+      "",
+      form.message.trim(),
+    ];
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+    setWhatsappUrl(url);
+    setSent(true);
+    setForm({ name: "", email: "", subject: "", message: "" });
+
+    const link = document.createElement("a");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
   };
 
   const inputStyle: React.CSSProperties = {
@@ -425,6 +425,44 @@ export function ContactosPage() {
                 <p style={{ color: "#ffffff", fontWeight: 500, fontSize: "clamp(1rem, 0.88rem + 0.5vw, 1.2rem)", margin: 0, lineHeight: 1.5 }}>
                   {tc.formSuccess}
                 </p>
+                {whatsappUrl && (
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: "inline-flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      gap: "8px",
+                      padding: "12px 24px",
+                      borderRadius: "10px",
+                      background: "#25D366",
+                      color: "#ffffff",
+                      fontWeight: 600,
+                      fontSize: "0.92rem",
+                      textDecoration: "none",
+                      marginTop: "6px",
+                    }}
+                  >
+                    Abrir no WhatsApp (+244 931 242 408)
+                  </a>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setSent(false)}
+                  style={{
+                    background: "transparent",
+                    border: "none",
+                    color: "rgba(255,255,255,0.55)",
+                    fontSize: "0.82rem",
+                    textDecoration: "underline",
+                    cursor: "pointer",
+                    fontFamily: "'Poppins', sans-serif",
+                  }}
+                >
+                  Enviar nova mensagem
+                </button>
               </div>
             ) : (
               <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
@@ -487,28 +525,21 @@ export function ContactosPage() {
                   </Link>.
                 </p>
 
-                {formError && (
-                  <p style={{ fontSize: "0.82rem", color: "#ff8080", margin: "0", textAlign: "center" }}>
-                    Ocorreu um erro ao enviar. Tente novamente ou contacte-nos directamente por email.
-                  </p>
-                )}
-
                 <motion.button
                   type="submit"
-                  disabled={sending}
-                  whileHover={sending ? {} : { scale: 1.015 }}
-                  whileTap={sending ? {} : { scale: 0.985 }}
+                  whileHover={{ scale: 1.015 }}
+                  whileTap={{ scale: 0.985 }}
                   style={{
                     width: "100%",
                     padding: "clamp(15px, 2vw, 18px) 0",
                     borderRadius: "10px",
-                    background: sending ? "rgba(0,53,145,0.55)" : "#003591",
+                    background: "#003591",
                     color: "#ffffff",
                     fontSize: "clamp(0.88rem, 0.82rem + 0.3vw, 1rem)",
                     fontWeight: 600,
                     letterSpacing: "0.04em",
                     border: "none",
-                    cursor: sending ? "not-allowed" : "pointer",
+                    cursor: "pointer",
                     fontFamily: "'Poppins', sans-serif",
                     marginTop: "4px",
                     transition: "background 0.2s",
@@ -518,17 +549,8 @@ export function ContactosPage() {
                     gap: "8px",
                   }}
                 >
-                  {sending ? (
-                    <>
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"
-                        style={{ animation: "spin 0.8s linear infinite" }}>
-                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
-                      </svg>
-                      A enviar…
-                    </>
-                  ) : tc.submitBtn}
+                  {tc.submitBtn}
                 </motion.button>
-                <style>{`@keyframes spin { to { transform: rotate(360deg); } }`}</style>
               </form>
             )}
           </motion.div>
