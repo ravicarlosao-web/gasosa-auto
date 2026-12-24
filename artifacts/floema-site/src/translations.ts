@@ -6,7 +6,7 @@ export const translations = {
     hero: {
       title1: "Referência em soluções automóveis, agrícolas e industriais em Angola",
       title2: "",
-      subtitle: "Qualidade e confiança que impulsionam Angola",
+      subtitle: "QUALIDADE E CONFIANÇA PARA MANTER ANGOLA EM MOVIMENTO",
       features: [
         "QUALIDADE\nCOMPROVADA",
         "CONFIANÇA\nE SEGURANÇA",
@@ -252,7 +252,7 @@ export const translations = {
       locations: [
         { city: "Luanda", role: "Sede Nacional", address: "Av. 21 de Janeiro", phones: ["+244 951 025 435", "+244 931 242 408"], email: "geral@cfagasosa.com" },
         { city: "Huambo", role: "Planalto Central", address: "Cidade Baixa", phones: ["+244 941 066 420"], email: "huambo@cfagasosa.com" },
-        { city: "Huíla", role: "Lubango", address: "Rua Aníbal de Melo", phones: ["+244 926 445 508"], email: "lubango@cfagasosa.com" },
+        { city: "Huíla", role: "Lubango", address: "Rua Aníbal de Melo", phones: ["+244 926 445 408"], email: "lubango@cfagasosa.com" },
       ],
       formLabel: "Envie uma mensagem",
       namePlaceholder: "O seu nome *",
@@ -281,7 +281,7 @@ export const translations = {
         "PARTNERSHIPS\nTHAT CREATE VALUE",
       ],
       subtitle:
-        "Quality and trust for those who drive Angola forward — in the fields, on the roads and in industry.",
+        "QUALITY AND TRUST TO KEEP ANGOLA MOVING",
       cardText1: "A company built",
       cardText2: "to last.",
       contactBtn: "CONTACT US",
@@ -521,7 +521,7 @@ export const translations = {
       locations: [
         { city: "Luanda", role: "National Headquarters", address: "Av. 21 de Janeiro", phones: ["+244 951 025 435", "+244 931 242 408"], email: "geral@cfagasosa.com" },
         { city: "Huambo", role: "Central Plateau", address: "Cidade Baixa", phones: ["+244 941 066 420"], email: "huambo@cfagasosa.com" },
-        { city: "Huíla", role: "Lubango", address: "Rua Aníbal de Melo", phones: ["+244 926 445 508"], email: "lubango@cfagasosa.com" },
+        { city: "Huíla", role: "Lubango", address: "Rua Aníbal de Melo", phones: ["+244 926 445 408"], email: "lubango@cfagasosa.com" },
       ],
       formLabel: "Send a message",
       namePlaceholder: "Your name *",
@@ -550,7 +550,7 @@ export const translations = {
         "ALIANZAS\nQUE GENERAN VALOR",
       ],
       subtitle:
-        "Calidad y confianza para quienes impulsan Angola — en los campos, en las carreteras y en las industrias.",
+        "CALIDAD Y CONFIANZA PARA MANTENER A ANGOLA EN MOVIMIENTO",
       cardText1: "Una empresa construida",
       cardText2: "para durar.",
       contactBtn: "CONTÁCTENOS",
@@ -790,7 +790,7 @@ export const translations = {
       locations: [
         { city: "Luanda", role: "Sede Nacional", address: "Av. 21 de Janeiro", phones: ["+244 951 025 435", "+244 931 242 408"], email: "geral@cfagasosa.com" },
         { city: "Huambo", role: "Meseta Central", address: "Cidade Baixa", phones: ["+244 941 066 420"], email: "huambo@cfagasosa.com" },
-        { city: "Huíla", role: "Lubango", address: "Rua Aníbal de Melo", phones: ["+244 926 445 508"], email: "lubango@cfagasosa.com" },
+        { city: "Huíla", role: "Lubango", address: "Rua Aníbal de Melo", phones: ["+244 926 445 408"], email: "lubango@cfagasosa.com" },
       ],
       formLabel: "Envíe un mensaje",
       namePlaceholder: "Su nombre *",

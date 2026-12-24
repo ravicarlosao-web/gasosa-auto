@@ -10,6 +10,7 @@ import { NoticiasPage } from "./pages/NoticiasPage";
 import { ContactosPage } from "./pages/ContactosPage";
 import { PangulinoPage } from "./pages/PangulinoPage";
 import { PrivacidadePage } from "./pages/PrivacidadePage";
+import { SHOW_BRANDS_PAGE } from "./lib/features";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -23,12 +24,12 @@ function Router() {
       <Route path="/infraestruturas" component={InfraestrutrasPage} />
       <Route path="/notícias" component={NoticiasPage} />
       <Route path="/noticias" component={NoticiasPage} />
-      <Route path="/pangulino" component={PangulinoPage} />
-      <Route path="/nossas-marcas" component={PangulinoPage} />
-      <Route path="/marcas-que-representamos" component={PangulinoPage} />
-      <Route path="/our-brands" component={PangulinoPage} />
-      <Route path="/brands-we-represent" component={PangulinoPage} />
-      <Route path="/nuestras-marcas" component={PangulinoPage} />
+      {SHOW_BRANDS_PAGE && <Route path="/pangulino" component={PangulinoPage} />}
+      {SHOW_BRANDS_PAGE && <Route path="/nossas-marcas" component={PangulinoPage} />}
+      {SHOW_BRANDS_PAGE && <Route path="/marcas-que-representamos" component={PangulinoPage} />}
+      {SHOW_BRANDS_PAGE && <Route path="/our-brands" component={PangulinoPage} />}
+      {SHOW_BRANDS_PAGE && <Route path="/brands-we-represent" component={PangulinoPage} />}
+      {SHOW_BRANDS_PAGE && <Route path="/nuestras-marcas" component={PangulinoPage} />}
       <Route path="/contactos" component={ContactosPage} />
       <Route path="/privacidade" component={PrivacidadePage} />
       <Route component={NotFound} />

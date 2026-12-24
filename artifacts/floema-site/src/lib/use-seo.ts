@@ -25,7 +25,7 @@ export const ORG_SCHEMA = {
   ],
   contactPoint: [
     { "@type": "ContactPoint", telephone: "+244951025435", contactType: "customer service", areaServed: "AO", availableLanguage: "Portuguese" },
-    { "@type": "ContactPoint", telephone: "+244926445508", contactType: "customer service", areaServed: "AO", availableLanguage: "Portuguese" },
+    { "@type": "ContactPoint", telephone: "+244926445408", contactType: "customer service", areaServed: "AO", availableLanguage: "Portuguese" },
     { "@type": "ContactPoint", telephone: "+244941066420", contactType: "customer service", areaServed: "AO", availableLanguage: "Portuguese" },
   ],
 };
@@ -55,7 +55,7 @@ export const LOCAL_BUSINESS_LUANDA = lbBase(
   "Loja principal da Gasosa Auto Agro em Luanda, com mais de 2.000 m² incluindo showroom, armazém e oficina de serviços rápidos."
 );
 export const LOCAL_BUSINESS_LUBANGO = lbBase(
-  "Lubango", "Rua Aníbal de Melo", "Lubango", "+244926445508",
+  "Lubango", "Rua Aníbal de Melo", "Lubango", "+244926445408",
   "Instalações da Gasosa Auto Agro no Lubango, com mais de 10.000 m² de área construída, incluindo lojas, armazéns e oficinas."
 );
 export const LOCAL_BUSINESS_HUAMBO = lbBase(

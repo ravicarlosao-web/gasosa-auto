@@ -6,6 +6,7 @@ import brand55      from "@assets/Design_sem_nome__5_-removebg-preview_178070304
 import brandPang    from "@assets/Design_sem_nome__6_-removebg-preview_1780703107192.png";
 import brandNergy   from "@assets/Design_sem_nome__7_-removebg-preview_1780703177496.png";
 import { useLang } from "../../i18n";
+import { SHOW_BRANDS_PAGE } from "../../lib/features";
 
 /* ── Paleta do site ── */
 const BG      = "#ffffff";
@@ -91,18 +92,21 @@ export function Footer() {
             {f.navLabel}
           </h4>
           <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: "10px", alignItems: "center" }}>
-            {f.navLinks.map((link, i) => (
-              <li key={link}>
-                <Link
-                  href={NAV_ROUTES[i] ?? "/"}
-                  style={{ fontSize: "0.88rem", color: MUTED, textDecoration: "none", transition: "color 0.2s" }}
-                  onMouseEnter={e => ((e.currentTarget as HTMLAnchorElement).style.color = TEXT)}
-                  onMouseLeave={e => ((e.currentTarget as HTMLAnchorElement).style.color = MUTED)}
-                >
-                  {link}
-                </Link>
-              </li>
-            ))}
+            {f.navLinks
+              .map((link, i) => ({ link, href: NAV_ROUTES[i] ?? "/" }))
+              .filter(({ href }) => SHOW_BRANDS_PAGE || href !== "/pangulino")
+              .map(({ link, href }) => (
+                <li key={link}>
+                  <Link
+                    href={href}
+                    style={{ fontSize: "0.88rem", color: MUTED, textDecoration: "none", transition: "color 0.2s" }}
+                    onMouseEnter={e => ((e.currentTarget as HTMLAnchorElement).style.color = TEXT)}
+                    onMouseLeave={e => ((e.currentTarget as HTMLAnchorElement).style.color = MUTED)}
+                  >
+                    {link}
+                  </Link>
+                </li>
+              ))}
           </ul>
         </div>
 

@@ -17,7 +17,7 @@ export function ContactosPage() {
 
   useSEO({
     title: "Fale Connosco — Estamos em Luanda, Lubango e Huambo",
-    description: "Entre em contacto com a Gasosa Auto Agro. Luanda: 951 025 435 · Lubango: 926 445 508 · Huambo: 941 066 420. Email: geral@cfagasosa.com.",
+    description: "Entre em contacto com a Gasosa Auto Agro. Luanda: 951 025 435 · Lubango: 926 445 408 · Huambo: 941 066 420. Email: geral@cfagasosa.com.",
     path: "/contactos",
     breadcrumb: { name: "Contactos", path: "/contactos" },
     schema: [LOCAL_BUSINESS_LUANDA, LOCAL_BUSINESS_LUBANGO, LOCAL_BUSINESS_HUAMBO],
